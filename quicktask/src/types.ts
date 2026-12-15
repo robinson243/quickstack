@@ -1,0 +1,1 @@
+export type Task = { id: number; titre: string; faite: boolean };
